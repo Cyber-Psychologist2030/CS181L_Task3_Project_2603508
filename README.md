@@ -14,3 +14,7 @@ Python
 
 ## Course
 CS181L - Application of ICT
+## Remote Update
+
+This update was made directly on GitHub.
+The project is synchronized with the local computer.
