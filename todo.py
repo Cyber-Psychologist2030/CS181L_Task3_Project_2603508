@@ -51,3 +51,20 @@ elif choice == "2":
     else:
         for i, task in enumerate(tasks, start=1):
             print(i, ".", task)
+            print("4. Delete Task")
+            elif choice == "4":
+
+    if len(tasks) == 0:
+        print("No tasks to delete.")
+
+    else:
+        for i, task in enumerate(tasks, start=1):
+            print(i, ".", task)
+
+        number = int(input("Enter task number to delete: "))
+
+        if 1 <= number <= len(tasks):
+            tasks.pop(number - 1)
+            print("Task deleted successfully!")
+        else:
+            print("Invalid task number.")
