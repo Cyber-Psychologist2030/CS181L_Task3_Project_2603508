@@ -36,3 +36,18 @@ while True:
 
     else:
         print("Invalid choice. Try again.")
+elif choice == "2":
+
+    print("\nYOUR TASKS")
+    print("Total Tasks:", len(tasks))
+    elif choice == "2":
+
+    print("\nYOUR TASKS")
+    print("Total Tasks:", len(tasks))
+
+    if len(tasks) == 0:
+        print("No tasks available.")
+
+    else:
+        for i, task in enumerate(tasks, start=1):
+            print(i, ".", task)
